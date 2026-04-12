@@ -1,0 +1,33 @@
+{
+  "name": "stellar-testkit-core",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for testing and debugging on the Stellar testnet",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stellar-devtools/stellar-testkit-core.git"
+  },
+  "keywords": ["stellar", "testnet", "sdk", "soroban", "blockchain"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/stellar-devtools/stellar-testkit-core/issues"
+  },
+  "homepage": "https://github.com/stellar-devtools/stellar-testkit-core#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^15.0.1",
+    "axios": "^1.15.0"
+  }
+}
